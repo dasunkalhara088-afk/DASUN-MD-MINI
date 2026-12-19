@@ -1,0 +1,16 @@
+{
+  "name": "dasun-md-bot",
+  "version": "2.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.10",
+    "@whiskeysockets/baileys": "^6.7.8",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "pino": "^9.5.0"
+  }
+}
